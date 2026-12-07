@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/david-grosskost/suitecrm-client-ludogeek/compare/v0.1.1...v0.1.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** bump david-grosskost/suitecrm-ext-custom-theme from 0.3.2 to 0.3.3 in the minor-and-patch group ([#5](https://github.com/david-grosskost/suitecrm-client-ludogeek/issues/5)) ([6ab50f2](https://github.com/david-grosskost/suitecrm-client-ludogeek/commit/6ab50f20d8a2951e24ede135a3375d278887a3cc))
+
 ## [0.1.1](https://github.com/david-grosskost/suitecrm-client-ludogeek/compare/v0.1.0...v0.1.1) (2026-12-07)
 
 
