@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/david-grosskost/suitecrm-client-ludogeek/compare/v0.1.0...v0.1.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* apply the Debian security updates in the client image ([#3](https://github.com/david-grosskost/suitecrm-client-ludogeek/issues/3)) ([e210dab](https://github.com/david-grosskost/suitecrm-client-ludogeek/commit/e210dab7b2066d9fef07cd55573dc95c9173dc5b))
+
 ## 0.1.0 (2026-12-07)
 
 
