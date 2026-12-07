@@ -1,7 +1,11 @@
-# SuiteCRM d'un client — modèle
+# SuiteCRM de LudoGeek
 
-Modèle des dépôts `suitecrm-client-<client>` : la prod SuiteCRM d'un client, née de sa démo
-au passage en prod (étape 3 du cycle de vie d'un projet client).
+La prod SuiteCRM de **LudoGeek** (boutique de jeux de société), née de sa démo
+`demo-ludogeek` : https://ludogeek.david-grosskost.fr, sur le VPS OVH (secours : VPS Hostinger).
+Extensions : `custom-theme`, `upstream-fixes`.
+
+Créé depuis [suitecrm-client-template](https://github.com/david-grosskost/suitecrm-client-template),
+dont la suite de cette page reprend la description.
 
 Un dépôt client est **léger** :
 
