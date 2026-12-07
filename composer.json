@@ -1,5 +1,5 @@
 {
-    "name": "david-grosskost/suitecrm-client-template",
+    "name": "david-grosskost/suitecrm-client-ludogeek",
     "description": "SuiteCRM of a client: the image of suitecrm-core, with the client's extensions.",
     "type": "project",
     "license": "proprietary",
@@ -56,7 +56,9 @@
         }
     ],
     "require": {
-        "composer/semver": "^3.4"
+        "composer/semver": "^3.4",
+        "david-grosskost/suitecrm-ext-custom-theme": "^0.3",
+        "david-grosskost/suitecrm-ext-upstream-fixes": "^0.2"
     },
     "require-dev": {
         "david-grosskost/suitecrm-devkit": "^0.35"
