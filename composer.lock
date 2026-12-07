@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d9361e5cf5a041e5c2107431e91bc0ab",
+    "content-hash": "110fa9369605f3e5be087e424da22ecd",
     "packages": [
         {
             "name": "composer/semver",
@@ -83,6 +83,74 @@
             ],
             "time": "2026-10-29T09:13:34+00:00",
             "published-time": "2026-10-29T09:14:11+00:00"
+        },
+        {
+            "name": "david-grosskost/suitecrm-ext-custom-theme",
+            "version": "v0.3.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/david-grosskost/suitecrm-ext-custom-theme",
+                "reference": "6d999d2de282ca5a65e878905cb9581445fbae7c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/david-grosskost/suitecrm-ext-custom-theme/zipball/6d999d2de282ca5a65e878905cb9581445fbae7c",
+                "reference": "6d999d2de282ca5a65e878905cb9581445fbae7c",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.4"
+            },
+            "require-dev": {
+                "david-grosskost/suitecrm-devkit": "^0.30"
+            },
+            "type": "suitecrm-extension",
+            "autoload-dev": {
+                "psr-4": {
+                    "SuiteCrmExt\\CustomTheme\\": "legacy/include/custom-theme/",
+                    "SuiteCrmExt\\CustomTheme\\Tests\\": "tests/"
+                }
+            },
+            "license": [
+                "proprietary"
+            ],
+            "description": "Rail vertical et couleurs de l'entreprise pour SuiteCRM 8.",
+            "time": "2026-12-02T21:25:05+00:00"
+        },
+        {
+            "name": "david-grosskost/suitecrm-ext-upstream-fixes",
+            "version": "v0.2.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/david-grosskost/suitecrm-ext-upstream-fixes",
+                "reference": "5563bacf0e1bd7a2d4a0c88e49d114c62ccb9fca"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/david-grosskost/suitecrm-ext-upstream-fixes/zipball/5563bacf0e1bd7a2d4a0c88e49d114c62ccb9fca",
+                "reference": "5563bacf0e1bd7a2d4a0c88e49d114c62ccb9fca",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.4"
+            },
+            "require-dev": {
+                "david-grosskost/suitecrm-devkit": "^0.26"
+            },
+            "type": "suitecrm-extension",
+            "autoload-dev": {
+                "classmap": [
+                    "legacy/include/"
+                ],
+                "psr-4": {
+                    "SuiteCrmExt\\UpstreamFixes\\Tests\\": "tests/"
+                }
+            },
+            "license": [
+                "proprietary"
+            ],
+            "description": "Correctifs de bugs de SuiteCRM, en attendant leur correction dans SuiteCRM.",
+            "time": "2026-11-16T20:28:10+00:00"
         }
     ],
     "packages-dev": [
