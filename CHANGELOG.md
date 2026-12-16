@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.0](https://github.com/david-grosskost/suitecrm-client-ludogeek/compare/v0.1.2...v0.2.0) (2026-12-16)
+
+
+### Features
+
+* suitecrm-devkit 0.38 and a weekly scan of the image ([#8](https://github.com/david-grosskost/suitecrm-client-ludogeek/issues/8)) ([8f80b9d](https://github.com/david-grosskost/suitecrm-client-ludogeek/commit/8f80b9db2aa65849bb461f9ab354be8219f9b259))
+
 ## [0.1.2](https://github.com/david-grosskost/suitecrm-client-ludogeek/compare/v0.1.1...v0.1.2) (2026-12-07)
 
 
