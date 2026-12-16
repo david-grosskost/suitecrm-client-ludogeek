@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/david-grosskost/suitecrm-client-ludogeek/compare/v0.2.0...v0.2.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump david-grosskost/suitecrm-core from 0.31.0 to 0.32.0 in /.docker ([#7](https://github.com/david-grosskost/suitecrm-client-ludogeek/issues/7)) ([17644a8](https://github.com/david-grosskost/suitecrm-client-ludogeek/commit/17644a83e0a0cc785e6332e9eda9417eb31f3bae))
+
 ## [0.2.0](https://github.com/david-grosskost/suitecrm-client-ludogeek/compare/v0.1.2...v0.2.0) (2026-12-16)
 
 
