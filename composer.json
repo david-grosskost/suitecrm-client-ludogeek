@@ -61,7 +61,7 @@
         "david-grosskost/suitecrm-ext-upstream-fixes": "^0.2"
     },
     "require-dev": {
-        "david-grosskost/suitecrm-devkit": "^0.35"
+        "david-grosskost/suitecrm-devkit": "^0.38"
     },
     "extra": {
         "suitecrm": {
