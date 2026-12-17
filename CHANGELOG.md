@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.4](https://github.com/david-grosskost/suitecrm-client-ludogeek/compare/v0.2.3...v0.2.4) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update suitecrm-devkit to 0.40 ([#15](https://github.com/david-grosskost/suitecrm-client-ludogeek/issues/15)) ([e191435](https://github.com/david-grosskost/suitecrm-client-ludogeek/commit/e191435062de985551d7575897940d34399995af))
+* **deps:** update suitecrm-devkit to 0.41 ([#17](https://github.com/david-grosskost/suitecrm-client-ludogeek/issues/17)) ([c87ca55](https://github.com/david-grosskost/suitecrm-client-ludogeek/commit/c87ca55c1b165cad1e2a1250ed19529e14afb33f))
+
 ## [0.2.3](https://github.com/david-grosskost/suitecrm-client-ludogeek/compare/v0.2.2...v0.2.3) (2026-12-16)
 
 
